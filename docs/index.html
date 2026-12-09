@@ -170,7 +170,31 @@
     <div class="step-head"><span class="num">05</span><h2>Lesen und planen</h2></div>
     <div class="step-body">
       <p><code>brief.md</code> ist die Aufgabe. <code>content-quelle.md</code> ist euer Material. Beides zuerst lesen.</p>
-      <p>Dann <code>plan.md</code> ausfüllen — ohne Agent. Das ist der Teil, der über das Ergebnis entscheidet. Der Agent liefert genau das, was im Plan steht; was dort vage ist, wird auf der Seite vage.</p>
+      <p>Dann <code>plan.md</code> ausfüllen. Das ist der Teil, der über das Ergebnis entscheidet — der Agent liefert genau das, was im Plan steht, und was dort vage ist, wird auf der Seite vage.</p>
+      <p>Claude hilft dabei, aber als <strong>Fragensteller</strong>, nicht als Autor. Diesen Prompt in <a href="https://claude.ai">claude.ai</a> benutzen:</p>
+      <div class="block">
+        <div class="block-bar">
+          <span class="block-label">Prompt 1 — ausfragen lassen</span>
+          <button class="copy" type="button" data-copy="Ich fülle eine Datei plan.md für eine Landingpage aus. Stelle mir nacheinander Fragen, bis du jeden Abschnitt mit meinen Antworten füllen kannst. Eine Frage pro Nachricht. Schlag keine Inhalte vor, die ich nicht genannt habe — frag stattdessen nach. Wenn eine Antwort zu vage ist, um danach zu bauen, sag mir das.">Kopieren</button>
+        </div>
+        <pre>Ich fülle eine Datei plan.md für eine Landingpage aus.
+Stelle mir nacheinander Fragen, bis du jeden Abschnitt mit
+meinen Antworten füllen kannst. Eine Frage pro Nachricht.
+Schlag keine Inhalte vor, die ich nicht genannt habe —
+frag stattdessen nach. Wenn eine Antwort zu vage ist, um
+danach zu bauen, sag mir das.</pre>
+      </div>
+      <p>Wenn ihr durch seid:</p>
+      <div class="block">
+        <div class="block-bar">
+          <span class="block-label">Prompt 2 — in Form bringen</span>
+          <button class="copy" type="button" data-copy="Schreib jetzt meine Antworten in der Struktur von plan.md auf. Nur das, was ich gesagt habe. Wo etwas fehlt, schreib FEHLT hin statt es auszudenken.">Kopieren</button>
+        </div>
+        <pre>Schreib jetzt meine Antworten in der Struktur von plan.md
+auf. Nur das, was ich gesagt habe. Wo etwas fehlt, schreib
+FEHLT hin statt es auszudenken.</pre>
+      </div>
+      <p class="muted">Ergebnis in <code>plan.md</code> im Codespace einfügen. Die FEHLT-Stellen füllt ihr selbst — das sind die Entscheidungen, die euch noch fehlen.</p>
     </div>
   </section>
 
@@ -198,7 +222,7 @@ Setze den Plan in index.html um.</pre>
         <li>Läuft es überhaupt?</li>
         <li>Stimmt der Inhalt, oder hat der Agent etwas dazuerfunden?</li>
         <li>Ergibt das Ergebnis fachlich Sinn?</li>
-        <li>Kann der Agent erklären, warum er es so gemacht hat?</li>
+        <li>Kann der Agent die Lösung begründen?</li>
       </ul>
       <p class="muted" style="margin-top:0.9rem">Plausibel aussehen und richtig sein ist nicht dasselbe.</p>
     </div>
