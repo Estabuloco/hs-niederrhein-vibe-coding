@@ -37,9 +37,11 @@ Wenn euch etwas fehlt, das auf einer guten Landingpage stehen müsste: notiert e
 - Der Hinweis „Studienprojekt" bleibt im Footer.
 - Keine echten Personenfotos, kein Hochschullogo. Platzhalter sind in `assets/`.
 
-## Fertig ist, wenn
+## Wann ist die Seite fertig?
 
-- die Seite auf dem Handy funktioniert
-- klar ist, was man tun soll (ein Call to Action, nicht fünf)
-- jemand in dreißig Sekunden versteht, worum es geht und ob es zu ihm passt
-- alles, was draufsteht, stimmt
+Das legt ihr selbst fest, in `plan.md`. Es ist die letzte Entscheidung im Plan und die,
+an der ihr euch nachher messen lasst.
+
+Ihr seid hier in der Rolle, in der ihr sonst abnehmt: Ihr habt im Studium gelernt, woran
+man eine Seite beurteilt. Was davon gilt für diese Seite, und wie schreibt ihr es so auf,
+dass man es nachprüfen kann statt darüber zu diskutieren?
