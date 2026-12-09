@@ -1,93 +1,61 @@
-# Plan
+Plan
 
-> Füllt diese Datei aus, **bevor** ihr den Coding-Agenten startet.
->
-> Der Agent liefert genau das, was hier steht. Was hier vage ist, wird auf der Seite vage.
-> Schreibt den Plan so, wie ihr ein Briefing an eine Agentur schreiben würdet: jemand, der
-> euch nicht kennt, muss daraus die richtige Seite bauen können.
->
-> Claude darf euch dabei helfen — aber als Fragensteller, nicht als Autor. Der Prompt
-> dafür steht in der README. Die Entscheidungen trefft ihr; ihr müsst sie nachher
-> begründen können.
->
-> Löscht die kursiven Hinweise, wenn ihr fertig seid.
+Kennzeichnung: Alles ohne Markierung stammt von dir. Alles mit [Vorschlag, prüfen] habe ich auf deine Bitte ergänzt, es ist nicht von dir und braucht deine Zustimmung.
 
----
+Ziel der Seite
 
-## Ziel der Seite
+Der Besucher klickt auf den Bewerbungslink zum Hochschulportal. Am Ende soll er ganz einfach seine Bewerbung einreichen können.
 
-*Was soll der Besucher tun, nachdem er die Seite gelesen hat? Ein Satz. Ein Ziel.*
+Zielgruppe
 
-## Zielgruppe
+Absolvent:innen eines wirtschaftlichen Bachelors mit 7 Semestern (210 ECTS), zwischen 22 und 35 Jahren. Die Altersspanne ist so weit gewählt, weil der Master (3 Semester, 90 ECTS) auch in Teilzeit angeboten wird.
 
-*Wer ist das, in einem Satz? Nicht „Studieninteressierte", sondern konkret genug, dass
-man beim Schreiben an jemanden denkt.*
+Was diese Person wissen muss, um sich zu entscheiden
+Welche beruflichen Aussichten gibt es?
+Welche Voraussetzungen gelten? (210 ECTS Bachelor)
+Ist der Master neben dem Beruf machbar?
+Ist er hybrid absolvierbar, also vor Ort oder auch mal online? (Lücke, wird auf der Seite nicht beantwortet)
+Gibt es Klausuren oder eher Hausarbeiten und Präsentationen? (Lücke, wird auf der Seite nicht beantwortet)
+Aufbau
+#	Abschnitt	Warum an dieser Stelle
+1	Master E-Commerce in 3 Semestern, als Randbemerkung: neben dem Beruf absolvierbar	Der wichtigste Catch ist die Dauer und die Vereinbarkeit des Studiums mit der beruflichen Entwicklung.
+2	Online Shops (steuern und optimieren) und Exkursion	Man muss erst wissen, was man lernt, um damit etwas anfangen zu können und um zu verstehen, welche Berufsaussichten wirklich Sinn machen.
+3	Berufsaussichten	Kommt nach den Modulen, weil man erst wissen muss, was man lernt, um zu verstehen, welche Berufsaussichten wirklich Sinn machen.
+4	Voraussetzungen	Es würde mich nicht stören, sie erst am Ende zu lesen.
+5	Kein fünfter Abschnitt	Gibt es nicht.
+Inhalt pro Abschnitt
 
-## Was diese Person wissen muss, um sich zu entscheiden
+Abschnitt 1: 3 Semester steht zuerst. Als Randbemerkung nur allgemein: neben dem Beruf absolvierbar. Teilzeit und die Semesterzahl dafür stehen nicht in diesem Abschnitt.
 
-*Drei bis fünf Punkte. Was war bei euch die Frage, an der die Entscheidung hing?*
+Abschnitt 2: Online Shops steuern und optimieren, mit den einzelnen Modulen aufgezählt. Dazu die Exkursion.
 
-## Aufbau
+Abschnitt 3: Internet business, Key Account Management.
 
-*Die Abschnitte in der Reihenfolge, in der sie auf der Seite stehen. Pro Abschnitt eine
-Zeile Begründung: warum steht der hier und nicht weiter unten?*
+Abschnitt 4: Bachelor mit 210 ECTS. [Vorschlag, prüfen] Hier steht auch, dass der Master in Teilzeit möglich ist (das ist der Ort für die Teilzeit-Info, die nicht in Abschnitt 1 steht). Genaue Angaben zu Teilzeit und Semesterzahl: FEHLT, die Zahl muss von dir kommen.
 
-| # | Abschnitt | Warum an dieser Stelle |
-|---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+Was wegfällt
+Strategie (Modulgruppe). Begründung: Abschnitt 2 soll bei den Online Shops und der Exkursion bleiben und kurz sein.
+Daten und Käuferverhalten (Modulgruppe). Begründung: wie oben, Abschnitt 2 soll kurz bleiben.
+Alles, was nicht in diesem Plan steht, kommt nicht auf die Seite. Weitere bewusste Streichungen: FEHLT
+Call to Action
 
-## Inhalt pro Abschnitt
+Bewerbungslink zum Hochschulportal. Ein Button mit dem Text „Jetzt bewerben", ohne Scrollen sichtbar im ersten Abschnitt. Es gibt nur diesen einen Link.
 
-*Was genau kommt rein — aus `content-quelle.md`. Stichpunkte reichen, der Agent formuliert aus.
-Aber: Was ihr hier nicht hinschreibt, steht nachher nicht auf der Seite.*
+Tonalität
 
-**Abschnitt 1:**
+Direkt, klar, motivierend. Beispielsatz: „In 3 Semestern zum Master E-Commerce."
 
-**Abschnitt 2:**
+Gestaltung
 
-**Abschnitt 3:**
+Sachlich, modern, aufgeräumt. Akzentfarbe: nicht festgelegt, der Agent wählt. Bilder: nur Typografie.
 
-**Abschnitt 4:**
+Fertig ist, wenn
 
-**Abschnitt 5:**
+Jeder Punkt ist einzeln nachprüfbar:
 
-## Was wegfällt
-
-*Was aus dem Quellmaterial kommt bewusst nicht auf die Seite? Begründung in einem Halbsatz.
-Das ist die wichtigste Entscheidung auf dieser Seite.*
-
-## Call to Action
-
-*Was genau soll geklickt werden, und wo steht das? Ein CTA, nicht fünf.*
-
-## Tonalität
-
-*Wie klingt die Seite? Zwei bis drei Adjektive und ein Beispielsatz, der so klingen soll.*
-
-## Gestaltung
-
-*Wie soll die Seite wirken? Zwei bis drei Adjektive — sachlich, jung, technisch, warm?
-Dazu, falls ihr wollt: eine Akzentfarbe und ob ihr Bilder einsetzt oder nur Typografie.*
-
-*Keine Pixelangaben. Ihr legt die Richtung fest, die Details entscheidet der Agent —
-und ihr beurteilt danach, ob das Ergebnis zur Richtung passt.*
-
-## Fertig ist, wenn
-
-*Eure Abnahmekriterien. Vier bis sechs Punkte, jeder einzeln nachprüfbar.*
-
-*Der Test: Könnten zwei Leute unabhängig voneinander zum selben Urteil kommen?
-„Sieht gut aus" könnten sie nicht. „Funktioniert bei 375 Pixel ohne seitliches Scrollen"
-schon. „Wirkt seriös" nicht. „Ein Call to Action, ohne Scrollen sichtbar" schon.*
-
-*Denkt an das, was ihr im Studium über die Beurteilung von Oberflächen gelernt habt —
-und übersetzt es in Punkte, die man abhaken kann.*
-
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+[ ] Die Abschnitte stehen in der Reihenfolge 1 bis 4 aus der Aufbau-Tabelle.
+[ ] Der Bewerbungslink ist als Button ohne Scrollen sichtbar (bei 1280 und bei 375 Pixel Breite).
+[ ] Es gibt genau einen Call to Action, kein zweites Linkziel zur Bewerbung.
+[ ] Bei 375 Pixel Breite gibt es kein seitliches Scrollen.
+[ ] Alle Inhalte stammen aus dem Plan. Was hier nicht steht, steht nicht auf der Seite.
+[ ] Die Fragen 4 und 5 (hybrid, Klausuren) werden auf der Seite nicht beantwortet, und es steht dort keine Behauptung dazu.
